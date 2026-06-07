@@ -1,0 +1,6 @@
+{
+  "name": "Tamil Cupid",
+  "description": "Charming Tamil dating opener and icebreaker generator. Create personalized Tanglish & Tamil pickup lines with AI based on interests, movie styles, and cultural references.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

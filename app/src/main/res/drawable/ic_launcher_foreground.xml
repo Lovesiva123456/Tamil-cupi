@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Gold Cupid Heart -->
+    <path
+        android:pathData="M54,27 C46,16 31,16 24,24 C16,32 16,48 27,59 L54,85 L81,59 C92,48 92,32 84,24 C77,16 62,16 54,27 Z"
+        android:strokeWidth="2"
+        android:strokeColor="#FFD700">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="27"
+                android:startY="16"
+                android:endX="81"
+                android:endY="85"
+                android:type="linear">
+                <item
+                    android:color="#FFF3B0"
+                    android:offset="0.0" />
+                <item
+                    android:color="#FFD700"
+                    android:offset="0.6" />
+                <item
+                    android:color="#FFA500"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Glowing star spark on top right -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M82,24 L84,26 L82,28 L80,26 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M24,42 L25,43 L24,44 L23,43 Z" />
+</vector>
